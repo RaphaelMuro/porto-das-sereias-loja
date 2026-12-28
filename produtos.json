@@ -1,0 +1,3328 @@
+{
+"produtos": [
+{
+"id": "maio-cleia-azul",
+"nome": "Maiô Cléia azul",
+"marca": "Azul",
+"hex": "#6f93dc",
+"mod": "maio-cleia",
+"cat": "Maiôs",
+"preco": 189.9,
+"est": true,
+"grade": {
+"38": 6,
+"40": 6,
+"42": 6,
+"44": 3,
+"46": 2,
+"48": 6,
+"50": 2
+},
+"estoque": 31,
+"peso": 0.3,
+"desc": "Alta compressão e modelagem que valoriza o corpo. Serve como maiô ou body, com alças confortáveis.",
+"det": [
+"Bojo com aro estruturado",
+"Duas camadas de forro",
+"Tecido com proteção UV50+",
+"Fabricação própria"
+],
+"img": "img/p55.webp",
+"imgs": [
+"img/p55.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 0
+},
+{
+"id": "maio-cleia-vermelho",
+"nome": "Maiô Cléia vermelho",
+"marca": "Vermelho",
+"hex": "#a81f26",
+"mod": "maio-cleia",
+"cat": "Maiôs",
+"preco": 189.9,
+"est": true,
+"grade": {
+"38": 1,
+"40": 6,
+"42": 3,
+"44": 2,
+"46": 1,
+"48": 0,
+"50": 5
+},
+"estoque": 18,
+"peso": 0.3,
+"desc": "Alta compressão e modelagem que valoriza o corpo. Serve como maiô ou body, com alças confortáveis.",
+"det": [
+"Bojo com aro estruturado",
+"Duas camadas de forro",
+"Tecido com proteção UV50+",
+"Fabricação própria"
+],
+"img": "img/p53.webp",
+"imgs": [
+"img/p53.webp",
+"img/p46.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 11
+},
+{
+"id": "maio-cleia-verde",
+"nome": "Maiô Cléia verde",
+"marca": "Verde",
+"hex": "#1f4a41",
+"mod": "maio-cleia",
+"cat": "Maiôs",
+"preco": 189.9,
+"est": true,
+"grade": {
+"38": 6,
+"40": 2,
+"42": 0,
+"44": 1,
+"46": 0,
+"48": 0,
+"50": 3
+},
+"estoque": 12,
+"peso": 0.3,
+"desc": "Alta compressão e modelagem que valoriza o corpo. Serve como maiô ou body, com alças confortáveis.",
+"det": [
+"Bojo com aro estruturado",
+"Duas camadas de forro",
+"Tecido com proteção UV50+",
+"Fabricação própria"
+],
+"img": "img/p67.webp",
+"imgs": [
+"img/p67.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 12
+},
+{
+"id": "maio-cleia-preto",
+"nome": "Maiô Cléia preto",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "maio-cleia",
+"cat": "Maiôs",
+"preco": 189.9,
+"est": true,
+"grade": {
+"38": 3,
+"40": 0,
+"42": 6,
+"44": 4,
+"46": 6,
+"48": 3,
+"50": 3
+},
+"estoque": 25,
+"peso": 0.3,
+"desc": "Alta compressão e modelagem que valoriza o corpo. Serve como maiô ou body, com alças confortáveis.",
+"det": [
+"Bojo com aro estruturado",
+"Duas camadas de forro",
+"Tecido com proteção UV50+",
+"Fabricação própria"
+],
+"img": "img/p33.webp",
+"imgs": [
+"img/p33.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 13
+},
+{
+"id": "maio-cleia-marrom",
+"nome": "Maiô Cléia marrom",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "maio-cleia",
+"cat": "Maiôs",
+"preco": 189.9,
+"est": true,
+"grade": {
+"38": 3,
+"40": 6,
+"42": 0,
+"44": 1,
+"46": 6,
+"48": 3,
+"50": 5
+},
+"estoque": 24,
+"peso": 0.3,
+"desc": "Alta compressão e modelagem que valoriza o corpo. Serve como maiô ou body, com alças confortáveis.",
+"det": [
+"Bojo com aro estruturado",
+"Duas camadas de forro",
+"Tecido com proteção UV50+",
+"Fabricação própria"
+],
+"img": "img/p21.webp",
+"imgs": [
+"img/p21.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 14
+},
+{
+"id": "maio-square-verde",
+"nome": "Maiô Square verde",
+"marca": "Verde",
+"hex": "#1f4a41",
+"mod": "maio-square",
+"cat": "Maiôs",
+"preco": 169.9,
+"est": true,
+"grade": {
+"38": 1,
+"40": 3,
+"42": 4,
+"44": 3,
+"46": 3,
+"48": 0,
+"50": 1
+},
+"estoque": 15,
+"peso": 0.3,
+"desc": "O básico com estilo. Decote reto, elegante e atemporal, com detalhes banhados a ouro nas alças.",
+"det": [
+"Bojo removível",
+"Fivelas de sol banhadas a ouro",
+"Tecido com proteção UV50+"
+],
+"img": "img/p13.webp",
+"imgs": [
+"img/p13.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 15
+},
+{
+"id": "maio-square-preto",
+"nome": "Maiô Square preto",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "maio-square",
+"cat": "Maiôs",
+"preco": 169.9,
+"est": true,
+"grade": {
+"38": 1,
+"40": 5,
+"42": 1,
+"44": 3,
+"46": 5,
+"48": 1,
+"50": 0
+},
+"estoque": 16,
+"peso": 0.3,
+"desc": "O básico com estilo. Decote reto, elegante e atemporal, com detalhes banhados a ouro nas alças.",
+"det": [
+"Bojo removível",
+"Fivelas de sol banhadas a ouro",
+"Tecido com proteção UV50+"
+],
+"img": "img/p42.webp",
+"imgs": [
+"img/p42.webp",
+"img/p43.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 16
+},
+{
+"id": "maio-square-vermelho",
+"nome": "Maiô Square vermelho",
+"marca": "Vermelho",
+"hex": "#a81f26",
+"mod": "maio-square",
+"cat": "Maiôs",
+"preco": 169.9,
+"est": true,
+"grade": {
+"38": 0,
+"40": 3,
+"42": 3,
+"44": 0,
+"46": 6,
+"48": 5,
+"50": 5
+},
+"estoque": 22,
+"peso": 0.3,
+"desc": "O básico com estilo. Decote reto, elegante e atemporal, com detalhes banhados a ouro nas alças.",
+"det": [
+"Bojo removível",
+"Fivelas de sol banhadas a ouro",
+"Tecido com proteção UV50+"
+],
+"img": "img/p44.webp",
+"imgs": [
+"img/p44.webp",
+"img/p45.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 17
+},
+{
+"id": "maio-aro-v-vermelho",
+"nome": "Maiô Aro V vermelho",
+"marca": "Vermelho",
+"hex": "#a81f26",
+"mod": "maio-aro-v",
+"cat": "Maiôs",
+"preco": 179.9,
+"est": true,
+"grade": {
+"38": 5,
+"40": 1,
+"42": 3,
+"44": 3,
+"46": 4,
+"48": 1,
+"50": 3
+},
+"estoque": 20,
+"peso": 0.3,
+"desc": "O aro em V sustenta e valoriza o decote. Os recortes modelam a silhueta.",
+"det": [
+"Aro em V",
+"Alta compressão",
+"Proteção UV"
+],
+"img": "img/p32.webp",
+"imgs": [
+"img/p32.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 18
+},
+{
+"id": "maio-aro-v-marrom",
+"nome": "Maiô Aro V marrom",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "maio-aro-v",
+"cat": "Maiôs",
+"preco": 179.9,
+"est": true,
+"grade": {
+"38": 4,
+"40": 0,
+"42": 5,
+"44": 1,
+"46": 2,
+"48": 3,
+"50": 1
+},
+"estoque": 16,
+"peso": 0.3,
+"desc": "O aro em V sustenta e valoriza o decote. Os recortes modelam a silhueta.",
+"det": [
+"Aro em V",
+"Alta compressão",
+"Proteção UV"
+],
+"img": "img/p148.webp",
+"imgs": [
+"img/p148.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 19
+},
+{
+"id": "maio-aro-v-off",
+"nome": "Maiô Aro V off",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "maio-aro-v",
+"cat": "Maiôs",
+"preco": 179.9,
+"est": true,
+"grade": {
+"38": 0,
+"40": 0,
+"42": 6,
+"44": 6,
+"46": 2,
+"48": 3,
+"50": 6
+},
+"estoque": 23,
+"peso": 0.3,
+"desc": "O aro em V sustenta e valoriza o decote. Os recortes modelam a silhueta.",
+"det": [
+"Aro em V",
+"Alta compressão",
+"Proteção UV"
+],
+"img": "img/p121.webp",
+"imgs": [
+"img/p121.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 20
+},
+{
+"id": "maio-multiamarracao-azul",
+"nome": "Maiô Multiamarração azul",
+"marca": "Azul",
+"hex": "#6f93dc",
+"mod": "maio-multiamarracao",
+"cat": "Maiôs",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 2,
+"G": 5,
+"GG": 5
+},
+"estoque": 15,
+"peso": 0.3,
+"desc": "Um maiô, várias amarrações. As miçangas saem para criar novos estilos. Também vai bem como body.",
+"det": [
+"Bojo removível",
+"Totalmente forrado",
+"Miçangas removíveis",
+"Fabricação própria"
+],
+"img": "img/p16.webp",
+"imgs": [
+"img/p16.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 21
+},
+{
+"id": "maio-multiamarracao-vermelho",
+"nome": "Maiô Multiamarração vermelho",
+"marca": "Vermelho",
+"hex": "#a81f26",
+"mod": "maio-multiamarracao",
+"cat": "Maiôs",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 5,
+"G": 5,
+"GG": 3
+},
+"estoque": 14,
+"peso": 0.3,
+"desc": "Um maiô, várias amarrações. As miçangas saem para criar novos estilos. Também vai bem como body.",
+"det": [
+"Bojo removível",
+"Totalmente forrado",
+"Miçangas removíveis",
+"Fabricação própria"
+],
+"img": "img/p66.webp",
+"imgs": [
+"img/p66.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 3
+},
+{
+"id": "maio-sol",
+"nome": "Maiô Sol",
+"marca": "Amarelo",
+"hex": "#f0d978",
+"mod": "maio-sol",
+"cat": "Maiôs",
+"preco": 179.9,
+"est": true,
+"grade": {
+"P": 0,
+"M": 3,
+"G": 3,
+"GG": 0
+},
+"estoque": 6,
+"peso": 0.3,
+"desc": "Ombro único em amarelo manteiga, com fivela de sol dourada.",
+"det": [
+"Ombro único",
+"Fivela de sol"
+],
+"img": "img/p64.webp",
+"imgs": [
+"img/p64.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 6
+},
+{
+"id": "maio-argola-marrom",
+"nome": "Maiô Argola marrom",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "maio-argola",
+"cat": "Maiôs",
+"preco": 169.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 2,
+"G": 5,
+"GG": 1,
+"XGG": 0
+},
+"estoque": 11,
+"peso": 0.3,
+"desc": "Ombro único com recorte e argola dourada. Caimento que realça o corpo.",
+"det": [
+"Ombro único",
+"Argola dourada",
+"Fabricação própria"
+],
+"img": "img/p116.webp",
+"imgs": [
+"img/p116.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 24
+},
+{
+"id": "maio-argola-bronze",
+"nome": "Maiô Argola bronze",
+"marca": "Bronze",
+"hex": "#c08050",
+"mod": "maio-argola",
+"cat": "Maiôs",
+"preco": 169.9,
+"est": true,
+"grade": {
+"P": 2,
+"M": 3,
+"G": 6,
+"GG": 3,
+"XGG": 0
+},
+"estoque": 14,
+"peso": 0.3,
+"desc": "Ombro único com recorte e argola dourada. Caimento que realça o corpo.",
+"det": [
+"Ombro único",
+"Argola dourada",
+"Fabricação própria"
+],
+"img": "img/p117.webp",
+"imgs": [
+"img/p117.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 25
+},
+{
+"id": "maio-engana-mamae",
+"nome": "Maiô Engana-Mamãe",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "maio-engana-mamae",
+"cat": "Maiôs",
+"preco": 179.9,
+"est": true,
+"grade": {
+"P": 4,
+"M": 3,
+"G": 5,
+"GG": 1
+},
+"estoque": 13,
+"peso": 0.3,
+"desc": "Recorte na cintura e textura diferenciada, com detalhe banhado a ouro.",
+"det": [
+"Totalmente forrado",
+"Bojo removível",
+"Tecido UV texturizado"
+],
+"img": "img/p6.webp",
+"imgs": [
+"img/p6.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 26
+},
+{
+"id": "maio-serenity-conchas",
+"nome": "Maiô Serenity Conchas",
+"marca": "Azul",
+"hex": "#6f93dc",
+"mod": "maio-serenity-conchas",
+"cat": "Maiôs",
+"preco": 289.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 1,
+"G": 3,
+"GG": 3
+},
+"estoque": 8,
+"peso": 0.3,
+"desc": "Bordado artesanal de conchas e pedrarias sobre azul serenity. Uma peça inspirada no mar.",
+"det": [
+"Bordado à mão",
+"Conchas e pedrarias"
+],
+"img": "img/p17.webp",
+"imgs": [
+"img/p17.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 27
+},
+{
+"id": "maio-serenity-flores",
+"nome": "Maiô Serenity Flores",
+"marca": "Azul",
+"hex": "#6f93dc",
+"mod": "maio-serenity-flores",
+"cat": "Maiôs",
+"preco": 239.9,
+"est": true,
+"grade": {
+"P": 0,
+"M": 4,
+"G": 4,
+"GG": 6
+},
+"estoque": 14,
+"peso": 0.3,
+"desc": "Azul claro com flores 3D aplicadas nas alças e decote em V.",
+"det": [
+"Flores 3D aplicadas",
+"Fabricação própria"
+],
+"img": "img/p102.webp",
+"imgs": [
+"img/p102.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 28
+},
+{
+"id": "maio-comfort",
+"nome": "Maiô Comfort",
+"marca": "Marinho",
+"hex": "#1c2450",
+"mod": "maio-comfort",
+"cat": "Maiôs",
+"preco": 159.9,
+"est": true,
+"grade": {
+"P": 2,
+"M": 6,
+"G": 2,
+"XGG": 5,
+"X1": 2,
+"X2": 2
+},
+"estoque": 19,
+"peso": 0.3,
+"desc": "Modela a cintura e assenta bem no corpo, com decote transpassado.",
+"det": [
+"Lycra encorpada",
+"Bojo removível",
+"Forro com proteção solar"
+],
+"img": "img/p176.webp",
+"imgs": [
+"img/p176.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 29
+},
+{
+"id": "maio-natacao-ziper",
+"nome": "Maiô Natação Zíper",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "maio-natacao-ziper",
+"cat": "Maiôs",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 3,
+"G": 3,
+"GG": 3,
+"XGG": 2,
+"X1": 3,
+"X2": 5
+},
+"estoque": 22,
+"peso": 0.3,
+"desc": "Zíper frontal e recorte azul royal. Pronto para nadar, treinar ou viajar.",
+"det": [
+"Zíper frontal",
+"Totalmente forrado",
+"Proteção solar"
+],
+"img": "img/p157.webp",
+"imgs": [
+"img/p157.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 30
+},
+{
+"id": "maio-hidro-cirre",
+"nome": "Maiô Hidro Cirrê",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "maio-hidro-cirre",
+"cat": "Maiôs",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 1,
+"G": 5,
+"GG": 0,
+"XGG": 1,
+"X1": 1,
+"X2": 0
+},
+"estoque": 14,
+"peso": 0.3,
+"desc": "Feito para hidroginástica e natação, em tecido cirrê com acabamento brilhante.",
+"det": [
+"Tecido cirrê",
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p159.webp",
+"imgs": [
+"img/p159.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 31
+},
+{
+"id": "biquini-serena-verde",
+"nome": "Biquíni Serena verde",
+"marca": "Verde",
+"hex": "#1f4a41",
+"mod": "biquini-serena",
+"cat": "Biquínis",
+"preco": 199.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 3,
+"G": 5,
+"GG": 3
+},
+"estoque": 14,
+"peso": 0.2,
+"desc": "Miçangas bordadas em todo o contorno. Um clássico com toque único.",
+"det": [
+"Bordado artesanal",
+"Laterais de amarrar"
+],
+"img": "img/p12.webp",
+"imgs": [
+"img/p12.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 4
+},
+{
+"id": "biquini-serena-vermelho",
+"nome": "Biquíni Serena vermelho",
+"marca": "Vermelho",
+"hex": "#a81f26",
+"mod": "biquini-serena",
+"cat": "Biquínis",
+"preco": 199.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 6,
+"G": 3,
+"GG": 2
+},
+"estoque": 16,
+"peso": 0.2,
+"desc": "Miçangas bordadas em todo o contorno. Um clássico com toque único.",
+"det": [
+"Bordado artesanal",
+"Laterais de amarrar"
+],
+"img": "img/p49.webp",
+"imgs": [
+"img/p49.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 33
+},
+{
+"id": "biquini-serena-off",
+"nome": "Biquíni Serena off",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "biquini-serena",
+"cat": "Biquínis",
+"preco": 199.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 2,
+"G": 3,
+"GG": 6
+},
+"estoque": 12,
+"peso": 0.2,
+"desc": "Miçangas bordadas em todo o contorno. Um clássico com toque único.",
+"det": [
+"Bordado artesanal",
+"Laterais de amarrar"
+],
+"img": "img/p14.webp",
+"imgs": [
+"img/p14.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 34
+},
+{
+"id": "biquini-micangas",
+"nome": "Biquíni Miçangas",
+"marca": "Terracota",
+"hex": "#a8432f",
+"mod": "biquini-micangas",
+"cat": "Biquínis",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 3,
+"G": 3,
+"GG": 3
+},
+"estoque": 10,
+"peso": 0.2,
+"desc": "Sai do básico com miçangas nas alças e nas amarrações.",
+"det": [
+"Proteção solar",
+"Detalhes em miçangas"
+],
+"img": "img/p51.webp",
+"imgs": [
+"img/p51.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 35
+},
+{
+"id": "biquini-cortininha-preto",
+"nome": "Biquíni Cortininha preto",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "biquini-cortininha",
+"cat": "Biquínis",
+"preco": 129.9,
+"est": true,
+"grade": {
+"38": 0,
+"40": 1,
+"42": 3,
+"44": 5,
+"46": 6,
+"48": 3,
+"50": 0,
+"52": 0
+},
+"estoque": 18,
+"peso": 0.2,
+"desc": "O clássico de amarrar, confortável e versátil.",
+"det": [
+"Proteção UV",
+"Bojo removível",
+"Elástico na alça"
+],
+"img": "img/p11.webp",
+"imgs": [
+"img/p11.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 36
+},
+{
+"id": "biquini-cortininha-vermelho",
+"nome": "Biquíni Cortininha vermelho",
+"marca": "Vermelho",
+"hex": "#a81f26",
+"mod": "biquini-cortininha",
+"cat": "Biquínis",
+"preco": 129.9,
+"est": true,
+"grade": {
+"38": 2,
+"40": 3,
+"42": 4,
+"44": 2,
+"46": 1,
+"48": 4,
+"50": 2,
+"52": 6
+},
+"estoque": 24,
+"peso": 0.2,
+"desc": "O clássico de amarrar, confortável e versátil.",
+"det": [
+"Proteção UV",
+"Bojo removível",
+"Elástico na alça"
+],
+"img": "img/p48.webp",
+"imgs": [
+"img/p48.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 37
+},
+{
+"id": "biquini-cortininha-turquesa",
+"nome": "Biquíni Cortininha turquesa",
+"marca": "Turquesa",
+"hex": "#19b8cf",
+"mod": "biquini-cortininha",
+"cat": "Biquínis",
+"preco": 129.9,
+"est": true,
+"grade": {
+"38": 4,
+"40": 2,
+"42": 0,
+"44": 0,
+"46": 6,
+"48": 4,
+"50": 3,
+"52": 0
+},
+"estoque": 19,
+"peso": 0.2,
+"desc": "O clássico de amarrar, confortável e versátil.",
+"det": [
+"Proteção UV",
+"Bojo removível",
+"Elástico na alça"
+],
+"img": "img/p68.webp",
+"imgs": [
+"img/p68.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 38
+},
+{
+"id": "biquini-cortininha-pink",
+"nome": "Biquíni Cortininha pink",
+"marca": "Pink",
+"hex": "#e534c5",
+"mod": "biquini-cortininha",
+"cat": "Biquínis",
+"preco": 129.9,
+"est": true,
+"grade": {
+"38": 0,
+"40": 1,
+"42": 6,
+"44": 1,
+"46": 3,
+"48": 4,
+"50": 2,
+"52": 1
+},
+"estoque": 18,
+"peso": 0.2,
+"desc": "O clássico de amarrar, confortável e versátil.",
+"det": [
+"Proteção UV",
+"Bojo removível",
+"Elástico na alça"
+],
+"img": "img/p70.webp",
+"imgs": [
+"img/p70.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 39
+},
+{
+"id": "biquini-buzios-marrom",
+"nome": "Biquíni Búzios marrom",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "biquini-buzios",
+"cat": "Biquínis",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 6,
+"G": 4,
+"GG": 0
+},
+"estoque": 11,
+"peso": 0.2,
+"desc": "Búzios e conchas bordados no top, em tom da temporada.",
+"det": [
+"Bordado artesanal",
+"Bojo removível"
+],
+"img": "img/p61.webp",
+"imgs": [
+"img/p61.webp",
+"img/p36.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 40
+},
+{
+"id": "biquini-buzios-preto",
+"nome": "Biquíni Búzios preto",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "biquini-buzios",
+"cat": "Biquínis",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 2,
+"M": 4,
+"G": 4,
+"GG": 1
+},
+"estoque": 11,
+"peso": 0.2,
+"desc": "Búzios e conchas bordados no top, em tom da temporada.",
+"det": [
+"Bordado artesanal",
+"Bojo removível"
+],
+"img": "img/p69.webp",
+"imgs": [
+"img/p69.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 41
+},
+{
+"id": "biquini-estrela",
+"nome": "Biquíni Estrela",
+"marca": "Amarelo",
+"hex": "#f0d978",
+"mod": "biquini-estrela",
+"cat": "Biquínis",
+"preco": 159.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 1,
+"G": 5,
+"GG": 0
+},
+"estoque": 12,
+"peso": 0.2,
+"desc": "Amarelo manteiga com estrelas-do-mar douradas.",
+"det": [
+"Top faixa",
+"Aplicações douradas"
+],
+"img": "img/p62.webp",
+"imgs": [
+"img/p62.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 42
+},
+{
+"id": "biquini-perola",
+"nome": "Biquíni Pérola",
+"marca": "Branco",
+"hex": "#ffffff",
+"mod": "biquini-perola",
+"cat": "Biquínis",
+"preco": 199.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 0,
+"G": 5,
+"GG": 5
+},
+"estoque": 16,
+"peso": 0.2,
+"desc": "Pérolas aplicadas uma a uma sobre branco. Feito para as festas de fim de ano.",
+"det": [
+"Pérolas aplicadas",
+"Fabricação própria"
+],
+"img": "img/p2.webp",
+"imgs": [
+"img/p2.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 43
+},
+{
+"id": "biquini-floral-perolas",
+"nome": "Biquíni Floral Pérolas",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "biquini-floral-perolas",
+"cat": "Biquínis",
+"preco": 219.9,
+"est": true,
+"grade": {
+"P": 0,
+"M": 1,
+"G": 1,
+"GG": 1
+},
+"estoque": 3,
+"peso": 0.2,
+"desc": "Renda floral com pérolas em off white. Peça limitada.",
+"det": [
+"Bordado floral",
+"Disponível do P ao GG"
+],
+"img": "img/p4.webp",
+"imgs": [
+"img/p4.webp",
+"img/p5.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 1
+},
+{
+"id": "biquini-serenity",
+"nome": "Biquíni Serenity",
+"marca": "Azul",
+"hex": "#6f93dc",
+"mod": "biquini-serenity",
+"cat": "Biquínis",
+"preco": 219.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 3,
+"G": 5,
+"GG": 4
+},
+"estoque": 13,
+"peso": 0.2,
+"desc": "Miniconchas e detalhes perolados bordados à mão sobre azul serenity.",
+"det": [
+"Bordado à mão",
+"Miniconchas"
+],
+"img": "img/p90.webp",
+"imgs": [
+"img/p90.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 45
+},
+{
+"id": "biquini-flores-3d",
+"nome": "Biquíni Flores 3D",
+"marca": "Branco",
+"hex": "#ffffff",
+"mod": "biquini-flores-3d",
+"cat": "Biquínis",
+"preco": 209.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 6,
+"G": 6,
+"GG": 6
+},
+"estoque": 23,
+"peso": 0.2,
+"desc": "Flores 3D no decote e calcinha de amarrar.",
+"det": [
+"Aplicações florais 3D",
+"Laterais de amarrar"
+],
+"img": "img/p91.webp",
+"imgs": [
+"img/p91.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 46
+},
+{
+"id": "biquini-bordado-a-mao",
+"nome": "Biquíni Bordado à Mão",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "biquini-bordado-a-mao",
+"cat": "Biquínis",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 0,
+"G": 3,
+"GG": 1
+},
+"estoque": 5,
+"peso": 0.2,
+"desc": "Conchas e madrepérolas contornam o top e a calcinha.",
+"det": [
+"Bojo removível",
+"Totalmente forrado",
+"Bordado à mão"
+],
+"img": "img/p186.webp",
+"imgs": [
+"img/p186.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 47
+},
+{
+"id": "biquini-estrelinhas",
+"nome": "Biquíni Estrelinhas",
+"marca": "Estampado",
+"hex": "#e79aa6",
+"mod": "biquini-estampado",
+"cat": "Biquínis",
+"preco": 119.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 0,
+"G": 3,
+"GG": 1
+},
+"estoque": 10,
+"peso": 0.2,
+"desc": "Edição limitada, com amarração ajustável.",
+"det": [
+"Bojo removível",
+"Forro com proteção solar",
+"Edição limitada"
+],
+"img": "img/p188.webp",
+"imgs": [
+"img/p188.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 48
+},
+{
+"id": "biquini-folhagem",
+"nome": "Biquíni Folhagem",
+"marca": "Estampado",
+"hex": "#2b3fb5",
+"mod": "biquini-folhagem",
+"cat": "Biquínis",
+"preco": 119.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 6,
+"G": 3,
+"GG": 0
+},
+"estoque": 15,
+"peso": 0.2,
+"desc": "Edição limitada, com amarração ajustável.",
+"det": [
+"Bojo removível",
+"Forro com proteção solar",
+"Edição limitada"
+],
+"img": "img/p191.webp",
+"imgs": [
+"img/p191.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 49
+},
+{
+"id": "biquini-conchas-do-mar",
+"nome": "Biquíni Conchas do Mar",
+"marca": "Menta",
+"hex": "#7fb18a",
+"mod": "biquini-conchas-do-mar",
+"cat": "Biquínis",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 4,
+"M": 3,
+"G": 2,
+"GG": 3
+},
+"estoque": 12,
+"peso": 0.2,
+"desc": "Artesanal, forrado e bordado à mão com pequenas conchas.",
+"det": [
+"Bordado à mão",
+"Forro com proteção solar"
+],
+"img": "img/p194.webp",
+"imgs": [
+"img/p194.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 50
+},
+{
+"id": "biquini-conchinhas",
+"nome": "Biquíni Conchinhas",
+"marca": "Branco",
+"hex": "#ffffff",
+"mod": "biquini-conchinhas",
+"cat": "Biquínis",
+"preco": 239.9,
+"est": true,
+"grade": {
+"P": 2,
+"M": 4,
+"G": 6,
+"GG": 6
+},
+"estoque": 18,
+"peso": 0.2,
+"desc": "Conchas, estrelas e pérolas sobre tecido texturizado branco.",
+"det": [
+"Bordado à mão",
+"Peça única"
+],
+"img": "img/p207.webp",
+"imgs": [
+"img/p207.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 51
+},
+{
+"id": "biquini-olivia",
+"nome": "Biquíni Olivia",
+"marca": "Bege",
+"hex": "#c3a27c",
+"mod": "biquini-olivia",
+"cat": "Biquínis",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 4,
+"G": 5,
+"GG": 3
+},
+"estoque": 15,
+"peso": 0.2,
+"desc": "Artesanal e forrado, com bordado em tom de areia.",
+"det": [
+"Feito à mão",
+"Proteção solar"
+],
+"img": "img/p175.webp",
+"imgs": [
+"img/p175.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 52
+},
+{
+"id": "biquini-cortinao-vermelho",
+"nome": "Biquíni Cortinão vermelho",
+"marca": "Vermelho",
+"hex": "#a81f26",
+"mod": "biquini-cortinao",
+"cat": "Biquínis",
+"preco": 139.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 5,
+"G": 3,
+"GG": 3,
+"XGG": 5,
+"X1": 3,
+"X2": 4
+},
+"estoque": 26,
+"peso": 0.2,
+"desc": "Mais sustentação, com alça larga e top franzido.",
+"det": [
+"Alça larga",
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p187.webp",
+"imgs": [
+"img/p187.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 53
+},
+{
+"id": "biquini-cortinao-marrom",
+"nome": "Biquíni Cortinão marrom",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "biquini-cortinao",
+"cat": "Biquínis",
+"preco": 139.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 2,
+"G": 2,
+"GG": 6,
+"XGG": 4,
+"X1": 0,
+"X2": 1
+},
+"estoque": 18,
+"peso": 0.2,
+"desc": "Mais sustentação, com alça larga e top franzido.",
+"det": [
+"Alça larga",
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p184.webp",
+"imgs": [
+"img/p184.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 54
+},
+{
+"id": "top-cortininha",
+"nome": "Top Cortininha",
+"marca": "",
+"hex": "",
+"mod": "top-cortininha",
+"cat": "Peças avulsas",
+"preco": 69.9,
+"est": true,
+"grade": {
+"38": 12,
+"40": 14,
+"42": 13,
+"44": 11,
+"46": 13,
+"48": 11,
+"50": 7,
+"52": 6
+},
+"estoque": 87,
+"peso": 0.12,
+"desc": "Escolha a cor e o tamanho, separado da calcinha.",
+"det": [
+"Lycra trilobal",
+"Bojo removível",
+"Forro duplo em poliamida"
+],
+"img": "img/topcort.webp",
+"imgs": [
+"img/topcort.webp"
+],
+"tags": [],
+"visivel": true,
+"cores": [
+[
+"Preto",
+"#17171b"
+],
+[
+"Marrom",
+"#5b3324"
+],
+[
+"Vermelho",
+"#a81f26"
+],
+[
+"Terracota",
+"#a8432f"
+],
+[
+"Verde",
+"#1f4a41"
+],
+[
+"Branco",
+"#ffffff"
+],
+[
+"Turquesa",
+"#19b8cf"
+],
+[
+"Pink",
+"#e534c5"
+],
+[
+"Azul",
+"#6f93dc"
+],
+[
+"Off",
+"#eee6d6"
+]
+],
+"ordem": 55
+},
+{
+"id": "top-cortinao",
+"nome": "Top Cortinão",
+"marca": "",
+"hex": "",
+"mod": "top-cortinao",
+"cat": "Peças avulsas",
+"preco": 74.9,
+"est": true,
+"grade": {
+"38": 13,
+"40": 9,
+"42": 6,
+"44": 10,
+"46": 9,
+"48": 8,
+"50": 6,
+"52": 7
+},
+"estoque": 68,
+"peso": 0.14,
+"desc": "Alça larga e mais sustentação. Vendido separado.",
+"det": [
+"Alça larga",
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p187.webp",
+"imgs": [
+"img/p187.webp"
+],
+"tags": [],
+"visivel": true,
+"cores": [
+[
+"Preto",
+"#17171b"
+],
+[
+"Marrom",
+"#5b3324"
+],
+[
+"Vermelho",
+"#a81f26"
+],
+[
+"Terracota",
+"#a8432f"
+],
+[
+"Verde",
+"#1f4a41"
+],
+[
+"Branco",
+"#ffffff"
+],
+[
+"Turquesa",
+"#19b8cf"
+],
+[
+"Pink",
+"#e534c5"
+],
+[
+"Azul",
+"#6f93dc"
+],
+[
+"Off",
+"#eee6d6"
+]
+],
+"ordem": 56
+},
+{
+"id": "calcinha-borboleta",
+"nome": "Calcinha Borboleta",
+"marca": "",
+"hex": "",
+"mod": "calcinha-borboleta",
+"cat": "Peças avulsas",
+"preco": 59.9,
+"est": true,
+"grade": {
+"38": 8,
+"40": 6,
+"42": 13,
+"44": 14,
+"46": 6,
+"48": 8,
+"50": 9,
+"52": 10
+},
+"estoque": 74,
+"peso": 0.1,
+"desc": "Mais larga no quadril, com elástico rebatido que ajusta sem marcar.",
+"det": [
+"Forrada",
+"Elástico rebatido",
+"Proteção solar"
+],
+"img": "img/p201.webp",
+"imgs": [
+"img/p201.webp"
+],
+"tags": [],
+"visivel": true,
+"cores": [
+[
+"Preto",
+"#17171b"
+],
+[
+"Marrom",
+"#5b3324"
+],
+[
+"Vermelho",
+"#a81f26"
+],
+[
+"Terracota",
+"#a8432f"
+],
+[
+"Verde",
+"#1f4a41"
+],
+[
+"Branco",
+"#ffffff"
+],
+[
+"Turquesa",
+"#19b8cf"
+],
+[
+"Pink",
+"#e534c5"
+],
+[
+"Azul",
+"#6f93dc"
+],
+[
+"Off",
+"#eee6d6"
+]
+],
+"ordem": 57
+},
+{
+"id": "calcinha-fio",
+"nome": "Calcinha Fio",
+"marca": "",
+"hex": "",
+"mod": "calcinha-fio",
+"cat": "Peças avulsas",
+"preco": 54.9,
+"est": true,
+"grade": {
+"38": 13,
+"40": 13,
+"42": 9,
+"44": 6,
+"46": 12,
+"48": 14,
+"50": 14,
+"52": 11
+},
+"estoque": 92,
+"peso": 0.08,
+"desc": "Cava alta e corte limpo. Vendida separada.",
+"det": [
+"Forrada",
+"Cava alta"
+],
+"img": "img/fio.webp",
+"imgs": [
+"img/fio.webp"
+],
+"tags": [],
+"visivel": true,
+"cores": [
+[
+"Preto",
+"#17171b"
+],
+[
+"Marrom",
+"#5b3324"
+],
+[
+"Vermelho",
+"#a81f26"
+],
+[
+"Terracota",
+"#a8432f"
+],
+[
+"Verde",
+"#1f4a41"
+],
+[
+"Branco",
+"#ffffff"
+],
+[
+"Turquesa",
+"#19b8cf"
+],
+[
+"Pink",
+"#e534c5"
+],
+[
+"Azul",
+"#6f93dc"
+],
+[
+"Off",
+"#eee6d6"
+]
+],
+"ordem": 58
+},
+{
+"id": "calcinha-argola",
+"nome": "Calcinha Argola",
+"marca": "",
+"hex": "",
+"mod": "calcinha-argola",
+"cat": "Peças avulsas",
+"preco": 59.9,
+"est": true,
+"grade": {
+"38": 7,
+"40": 10,
+"42": 14,
+"44": 11,
+"46": 10,
+"48": 6,
+"50": 11,
+"52": 14
+},
+"estoque": 83,
+"peso": 0.08,
+"desc": "Alça lateral com argola do mesmo tecido. Vendida separada.",
+"det": [
+"Forrada",
+"Argola lateral"
+],
+"img": "img/argola.webp",
+"imgs": [
+"img/argola.webp"
+],
+"tags": [],
+"visivel": true,
+"cores": [
+[
+"Preto",
+"#17171b"
+],
+[
+"Marrom",
+"#5b3324"
+],
+[
+"Vermelho",
+"#a81f26"
+],
+[
+"Terracota",
+"#a8432f"
+],
+[
+"Verde",
+"#1f4a41"
+],
+[
+"Branco",
+"#ffffff"
+],
+[
+"Turquesa",
+"#19b8cf"
+],
+[
+"Pink",
+"#e534c5"
+],
+[
+"Azul",
+"#6f93dc"
+],
+[
+"Off",
+"#eee6d6"
+]
+],
+"ordem": 59
+},
+{
+"id": "vestido-de-croche",
+"nome": "Vestido de Crochê",
+"marca": "Bege",
+"hex": "#c3a27c",
+"mod": "vestido-de-croche",
+"cat": "Crochê",
+"preco": 249.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.35,
+"desc": "Crochê artesanal com acabamento impecável. Peça exclusiva para compor looks de verão.",
+"det": [
+"Feito à mão",
+"Peça única"
+],
+"img": "img/p22.webp",
+"imgs": [
+"img/p22.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 60
+},
+{
+"id": "conjunto-croche-e-telinha",
+"nome": "Conjunto Crochê e Telinha",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "conjunto-croche-e-telinha",
+"cat": "Crochê",
+"preco": 289.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.4,
+"desc": "Top de crochê com saia de telinha e flor aplicada.",
+"det": [
+"Feito à mão",
+"Peça única"
+],
+"img": "img/p23.webp",
+"imgs": [
+"img/p23.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 5
+},
+{
+"id": "biquini-de-croche-nude",
+"nome": "Biquíni de Crochê Nude",
+"marca": "Nude",
+"hex": "#cda78f",
+"mod": "biquini-de-croche-nude",
+"cat": "Crochê",
+"preco": 219.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.2,
+"desc": "Riqueza de detalhes, com flores e contas nas alças.",
+"det": [
+"Feito à mão",
+"Peça única"
+],
+"img": "img/p24.webp",
+"imgs": [
+"img/p24.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 62
+},
+{
+"id": "top-conchas-com-perolas",
+"nome": "Top Conchas com Pérolas",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "top-conchas-com-perolas",
+"cat": "Crochê",
+"preco": 179.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.18,
+"desc": "Modelagem inspirada em conchas, com pérolas bordadas.",
+"det": [
+"Feito à mão",
+"Pérolas bordadas",
+"Peça única"
+],
+"img": "img/p28.webp",
+"imgs": [
+"img/p28.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 63
+},
+{
+"id": "top-off-white-perolas",
+"nome": "Top Off White Pérolas",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "top-off-white-perolas",
+"cat": "Crochê",
+"preco": 169.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.18,
+"desc": "Bordado em pedrarias e acabamento refinado.",
+"det": [
+"Feito à mão",
+"Peça única"
+],
+"img": "img/p29.webp",
+"imgs": [
+"img/p29.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 64
+},
+{
+"id": "conjunto-flores-e-calca",
+"nome": "Conjunto Flores e Calça",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "conjunto-flores-e-calca",
+"cat": "Crochê",
+"preco": 319.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.5,
+"desc": "Top com flores de crochê aplicadas e calça de telinha.",
+"det": [
+"Feito à mão",
+"Peça única"
+],
+"img": "img/p30.webp",
+"imgs": [
+"img/p30.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 65
+},
+{
+"id": "biquini-croche-bordado",
+"nome": "Biquíni Crochê Bordado",
+"marca": "Nude",
+"hex": "#cda78f",
+"mod": "biquini-croche-bordado",
+"cat": "Crochê",
+"preco": 229.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.2,
+"desc": "Crochê bordado à mão com conchas.",
+"det": [
+"Feito à mão",
+"Peça única"
+],
+"img": "img/p200.webp",
+"imgs": [
+"img/p200.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 66
+},
+{
+"id": "saia-de-croche",
+"nome": "Saia de Crochê",
+"marca": "Nude",
+"hex": "#cda78f",
+"mod": "saia-de-croche",
+"cat": "Crochê",
+"preco": 149.9,
+"est": true,
+"grade": {
+"Único": 1
+},
+"estoque": 1,
+"peso": 0.2,
+"desc": "Fenda lateral e barra trabalhada.",
+"det": [
+"Feito à mão",
+"Peça única"
+],
+"img": "img/p198.webp",
+"imgs": [
+"img/p198.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 67
+},
+{
+"id": "calca-telinha",
+"nome": "Calça Telinha",
+"marca": "Off",
+"hex": "#eee6d6",
+"mod": "calca-telinha",
+"cat": "Saídas",
+"preco": 169.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 0,
+"G": 6,
+"GG": 4
+},
+"estoque": 11,
+"peso": 0.35,
+"desc": "Leve e soltinha, para usar sobre o biquíni ou o maiô.",
+"det": [
+"Cós com amarração",
+"Tecido vazado"
+],
+"img": "img/p36.webp",
+"imgs": [
+"img/p36.webp",
+"img/p19.webp",
+"img/p63.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 7
+},
+{
+"id": "calca-de-tule",
+"nome": "Calça de Tule",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "calca-de-tule",
+"cat": "Saídas",
+"preco": 169.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 3,
+"G": 6,
+"GG": 0
+},
+"estoque": 14,
+"peso": 0.35,
+"desc": "Tule rendado e corte amplo. Completa o maiô com sofisticação.",
+"det": [
+"Tule rendado"
+],
+"img": "img/p43.webp",
+"imgs": [
+"img/p43.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 69
+},
+{
+"id": "pareo-estrela-do-mar-azul",
+"nome": "Pareô Estrela-do-Mar azul",
+"marca": "Azul",
+"hex": "#6f93dc",
+"mod": "pareo-estrela-do-mar",
+"cat": "Saídas",
+"preco": 139.9,
+"est": true,
+"grade": {
+"Único": 8
+},
+"estoque": 8,
+"peso": 0.25,
+"desc": "Vestido, saia ou lenço. Estampa com conchas e estrelas do mar.",
+"det": [
+"Várias amarrações",
+"Estampa exclusiva"
+],
+"img": "img/p54.webp",
+"imgs": [
+"img/p54.webp",
+"img/p57.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 70
+},
+{
+"id": "pareo-estrela-do-mar-terracota",
+"nome": "Pareô Estrela-do-Mar terracota",
+"marca": "Terracota",
+"hex": "#a8432f",
+"mod": "pareo-estrela-do-mar",
+"cat": "Saídas",
+"preco": 139.9,
+"est": true,
+"grade": {
+"Único": 8
+},
+"estoque": 8,
+"peso": 0.25,
+"desc": "Vestido, saia ou lenço. Estampa com conchas e estrelas do mar.",
+"det": [
+"Várias amarrações",
+"Estampa exclusiva"
+],
+"img": "img/p50.webp",
+"imgs": [
+"img/p50.webp",
+"img/p46.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 2
+},
+{
+"id": "saida-multiformas",
+"nome": "Saída Multiformas",
+"marca": "Terracota",
+"hex": "#a8432f",
+"mod": "saida-multiformas",
+"cat": "Saídas",
+"preco": 99.9,
+"est": true,
+"grade": {
+"Único": 12
+},
+"estoque": 12,
+"peso": 0.2,
+"desc": "Amarre no pescoço, na cintura ou no ombro.",
+"det": [
+"Várias amarrações",
+"Proteção solar"
+],
+"img": "img/p47.webp",
+"imgs": [
+"img/p47.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 72
+},
+{
+"id": "saia-envelope-curta",
+"nome": "Saia Envelope Curta",
+"marca": "Terracota",
+"hex": "#a8432f",
+"mod": "saia-envelope-curta",
+"cat": "Saídas",
+"preco": 79.9,
+"est": true,
+"grade": {
+"P": 0,
+"M": 2,
+"G": 4,
+"GG": 2
+},
+"estoque": 8,
+"peso": 0.15,
+"desc": "Curtinha, de amarrar, combina com maiô e biquíni.",
+"det": [
+"Amarração lateral"
+],
+"img": "img/p45.webp",
+"imgs": [
+"img/p45.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 73
+},
+{
+"id": "saia-envelope-midi",
+"nome": "Saia Envelope Midi",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "saia-envelope-midi",
+"cat": "Saídas",
+"preco": 109.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 2,
+"G": 6,
+"GG": 6
+},
+"estoque": 20,
+"peso": 0.25,
+"desc": "Elegância que sai da praia direto para o almoço.",
+"det": [
+"Proteção UV",
+"Amarração lateral"
+],
+"img": "img/p20.webp",
+"imgs": [
+"img/p20.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 74
+},
+{
+"id": "saida-bata-branco",
+"nome": "Saída Bata branco",
+"marca": "Branco",
+"hex": "#ffffff",
+"mod": "saida-bata",
+"cat": "Saídas",
+"preco": 139.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 3,
+"G": 6,
+"GG": 3
+},
+"estoque": 13,
+"peso": 0.25,
+"desc": "Prática, de manga longa, em poliamida com ponto trabalhado.",
+"det": [
+"Poliamida",
+"Proteção solar"
+],
+"img": "img/p192.webp",
+"imgs": [
+"img/p192.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 75
+},
+{
+"id": "saida-bata-preto",
+"nome": "Saída Bata preto",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "saida-bata",
+"cat": "Saídas",
+"preco": 139.9,
+"est": true,
+"grade": {
+"P": 2,
+"M": 3,
+"G": 3,
+"GG": 5
+},
+"estoque": 13,
+"peso": 0.25,
+"desc": "Prática, de manga longa, em poliamida com ponto trabalhado.",
+"det": [
+"Poliamida",
+"Proteção solar"
+],
+"img": "img/p174.webp",
+"imgs": [
+"img/p174.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 76
+},
+{
+"id": "saia-pareo",
+"nome": "Saia Pareô",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "saia-pareo",
+"cat": "Saídas",
+"preco": 89.9,
+"est": true,
+"grade": {
+"Único": 15
+},
+"estoque": 15,
+"peso": 0.2,
+"desc": "Várias amarrações e acabamento na barra.",
+"det": [
+"Poliamida",
+"Proteção solar",
+"Tamanho único"
+],
+"img": "img/pareopreto.webp",
+"imgs": [
+"img/pareopreto.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 77
+},
+{
+"id": "short-praia",
+"nome": "Short Praia",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "short-praia",
+"cat": "Saídas",
+"preco": 89.9,
+"est": true,
+"grade": {
+"38": 3,
+"40": 3,
+"42": 2,
+"44": 3,
+"46": 6,
+"48": 3,
+"50": 5
+},
+"estoque": 25,
+"peso": 0.2,
+"desc": "Secagem rápida e regulagem lateral no comprimento.",
+"det": [
+"Secagem rápida",
+"Proteção UV"
+],
+"img": "img/p41.webp",
+"imgs": [
+"img/p41.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 78
+},
+{
+"id": "fivela-dourada",
+"nome": "Fivela Dourada",
+"marca": "Dourado",
+"hex": "#b99343",
+"mod": "fivela-dourada",
+"cat": "Saídas",
+"preco": 29.9,
+"est": true,
+"grade": {
+"Único": 15
+},
+"estoque": 15,
+"peso": 0.05,
+"desc": "Prende a canga ou a saída em segundos. Sol ou estrela.",
+"det": [
+"Banhada a ouro"
+],
+"img": "img/p39.webp",
+"imgs": [
+"img/p39.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 79
+},
+{
+"id": "conjunto-saia-short-pink",
+"nome": "Conjunto Saia-Short pink",
+"marca": "Pink",
+"hex": "#c51479",
+"mod": "conjunto-saia-short",
+"cat": "Fitness",
+"preco": 159.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 0,
+"G": 5,
+"GG": 0,
+"XGG": 0,
+"X1": 5,
+"X2": 1
+},
+"estoque": 12,
+"peso": 0.4,
+"desc": "Top com sustentação e saia-short que acompanha o movimento.",
+"det": [
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p111.webp",
+"imgs": [
+"img/p111.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 80
+},
+{
+"id": "conjunto-saia-short-branco",
+"nome": "Conjunto Saia-Short branco",
+"marca": "Branco",
+"hex": "#ffffff",
+"mod": "conjunto-saia-short",
+"cat": "Fitness",
+"preco": 159.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 1,
+"G": 2,
+"GG": 1,
+"XGG": 6,
+"X1": 5,
+"X2": 5
+},
+"estoque": 26,
+"peso": 0.4,
+"desc": "Top com sustentação e saia-short que acompanha o movimento.",
+"det": [
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p110.webp",
+"imgs": [
+"img/p110.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 81
+},
+{
+"id": "conjunto-saia-short-magenta",
+"nome": "Conjunto Saia-Short magenta",
+"marca": "Magenta",
+"hex": "#a3157f",
+"mod": "conjunto-saia-short",
+"cat": "Fitness",
+"preco": 159.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 3,
+"G": 6,
+"GG": 6,
+"XGG": 2,
+"X1": 4,
+"X2": 5
+},
+"estoque": 29,
+"peso": 0.4,
+"desc": "Top com sustentação e saia-short que acompanha o movimento.",
+"det": [
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p183.webp",
+"imgs": [
+"img/p183.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 82
+},
+{
+"id": "conjunto-saia-leve",
+"nome": "Conjunto Saia Leve",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "conjunto-saia-leve",
+"cat": "Fitness",
+"preco": 159.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 4,
+"G": 1,
+"GG": 3
+},
+"estoque": 14,
+"peso": 0.4,
+"desc": "Top alongado e saia fluida com short interno.",
+"det": [
+"Fabricação própria"
+],
+"img": "img/p85.webp",
+"imgs": [
+"img/p85.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 83
+},
+{
+"id": "conjunto-top-e-calca",
+"nome": "Conjunto Top e Calça",
+"marca": "Marinho",
+"hex": "#1c2450",
+"mod": "conjunto-top-e-calca",
+"cat": "Fitness",
+"preco": 179.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 0,
+"G": 3,
+"GG": 2,
+"XGG": 0,
+"X1": 0,
+"X2": 3
+},
+"estoque": 13,
+"peso": 0.45,
+"desc": "Top com forro térmico e calça de cós largo.",
+"det": [
+"Frente dupla",
+"Bojo removível",
+"Cós largo"
+],
+"img": "img/p113.webp",
+"imgs": [
+"img/p113.webp",
+"img/p114.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 84
+},
+{
+"id": "conjunto-um-ombro",
+"nome": "Conjunto Um Ombro",
+"marca": "Oliva",
+"hex": "#5b6b3d",
+"mod": "conjunto-um-ombro",
+"cat": "Fitness",
+"preco": 189.9,
+"est": true,
+"grade": {
+"P": 2,
+"M": 3,
+"G": 0,
+"GG": 3,
+"XGG": 4,
+"X1": 4,
+"X2": 3
+},
+"estoque": 19,
+"peso": 0.45,
+"desc": "Top de um ombro só e calça forrada com recorte.",
+"det": [
+"Zero transparência",
+"Bojo removível",
+"Proteção solar"
+],
+"img": "img/p161.webp",
+"imgs": [
+"img/p161.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 85
+},
+{
+"id": "conjunto-top-e-short",
+"nome": "Conjunto Top e Short",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "conjunto-top-e-short",
+"cat": "Fitness",
+"preco": 139.9,
+"est": true,
+"grade": {
+"P": 6,
+"M": 1,
+"G": 6,
+"GG": 1
+},
+"estoque": 14,
+"peso": 0.35,
+"desc": "Leve, firme e confortável do treino ao pós-treino.",
+"det": [
+"Cintura alta",
+"Fabricação própria"
+],
+"img": "img/p74.webp",
+"imgs": [
+"img/p74.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 86
+},
+{
+"id": "conjunto-blusa-e-saia-short",
+"nome": "Conjunto Blusa e Saia-Short",
+"marca": "Celeste",
+"hex": "#bcdbe6",
+"mod": "conjunto-blusa-e-saia-short",
+"cat": "Fitness",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 3,
+"G": 5,
+"GG": 0
+},
+"estoque": 11,
+"peso": 0.4,
+"desc": "Blusa soltinha com saia-short da mesma cor.",
+"det": [
+"Tecido leve"
+],
+"img": "img/p75.webp",
+"imgs": [
+"img/p75.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 87
+},
+{
+"id": "conjunto-bermuda",
+"nome": "Conjunto Bermuda",
+"marca": "Branco",
+"hex": "#ffffff",
+"mod": "conjunto-bermuda",
+"cat": "Fitness",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 5,
+"G": 2,
+"GG": 3,
+"XGG": 3,
+"X1": 3,
+"X2": 2
+},
+"estoque": 23,
+"peso": 0.4,
+"desc": "Top nadador e bermuda de cintura alta com telinha.",
+"det": [
+"Cintura alta",
+"Bolso em tela"
+],
+"img": "img/p142.webp",
+"imgs": [
+"img/p142.webp",
+"img/p123.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 88
+},
+{
+"id": "macaquinho",
+"nome": "Macaquinho",
+"marca": "Marinho",
+"hex": "#1c2450",
+"mod": "macaquinho",
+"cat": "Fitness",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 4,
+"G": 2,
+"GG": 4
+},
+"estoque": 13,
+"peso": 0.3,
+"desc": "Alças finas e tecido firme. Veste e está pronto.",
+"det": [
+"Proteção solar",
+"Totalmente forrado",
+"Bojo removível"
+],
+"img": "img/p137.webp",
+"imgs": [
+"img/p137.webp",
+"img/p162.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 89
+},
+{
+"id": "top-treino",
+"nome": "Top Treino",
+"marca": "Celeste",
+"hex": "#bcdbe6",
+"mod": "top-treino",
+"cat": "Fitness",
+"preco": 79.9,
+"est": true,
+"grade": {
+"P": 4,
+"M": 3,
+"G": 3,
+"GG": 3
+},
+"estoque": 13,
+"peso": 0.15,
+"desc": "Sustenta sem apertar e não perde o formato.",
+"det": [
+"Fabricação própria",
+"Alta sustentação"
+],
+"img": "img/p73.webp",
+"imgs": [
+"img/p73.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 90
+},
+{
+"id": "top-ombro-vazado",
+"nome": "Top Ombro Vazado",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "top-ombro-vazado",
+"cat": "Fitness",
+"preco": 79.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 2,
+"G": 3,
+"GG": 2
+},
+"estoque": 8,
+"peso": 0.15,
+"desc": "Um ombro só, com detalhe vazado na alça.",
+"det": [
+"Detalhe vazado"
+],
+"img": "img/p127.webp",
+"imgs": [
+"img/p127.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 91
+},
+{
+"id": "blusa-dry-uv50-lilas",
+"nome": "Blusa Dry UV50+ lilás",
+"marca": "Lilás",
+"hex": "#8f6181",
+"mod": "blusa-dry-uv50",
+"cat": "Fitness",
+"preco": 79.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 3,
+"G": 5,
+"GG": 1
+},
+"estoque": 10,
+"peso": 0.15,
+"desc": "Respirável, absorve o suor e protege do sol.",
+"det": [
+"Poliamida",
+"UV50+"
+],
+"img": "img/p72.webp",
+"imgs": [
+"img/p72.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 92
+},
+{
+"id": "blusa-dry-uv50-preto",
+"nome": "Blusa Dry UV50+ preto",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "blusa-dry-uv50",
+"cat": "Fitness",
+"preco": 79.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 5,
+"G": 2,
+"GG": 3
+},
+"estoque": 15,
+"peso": 0.15,
+"desc": "Respirável, absorve o suor e protege do sol.",
+"det": [
+"Poliamida",
+"UV50+"
+],
+"img": "img/p82.webp",
+"imgs": [
+"img/p82.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 93
+},
+{
+"id": "blusa-manga-longa-uv-oliva",
+"nome": "Blusa Manga Longa UV oliva",
+"marca": "Oliva",
+"hex": "#5b6b3d",
+"mod": "blusa-manga-longa-uv",
+"cat": "Fitness",
+"preco": 99.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 0,
+"G": 1,
+"GG": 3
+},
+"estoque": 9,
+"peso": 0.2,
+"desc": "Leve e respirável, para treinar, caminhar ou ir à praia.",
+"det": [
+"Poliamida",
+"UV50+"
+],
+"img": "img/p84.webp",
+"imgs": [
+"img/p84.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 94
+},
+{
+"id": "blusa-manga-longa-uv-rosa",
+"nome": "Blusa Manga Longa UV rosa",
+"marca": "Rosa",
+"hex": "#f45f96",
+"mod": "blusa-manga-longa-uv",
+"cat": "Fitness",
+"preco": 99.9,
+"est": true,
+"grade": {
+"P": 4,
+"M": 4,
+"G": 1,
+"GG": 4
+},
+"estoque": 13,
+"peso": 0.2,
+"desc": "Leve e respirável, para treinar, caminhar ou ir à praia.",
+"det": [
+"Poliamida",
+"UV50+"
+],
+"img": "img/p76.webp",
+"imgs": [
+"img/p76.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 95
+},
+{
+"id": "blusa-manga-longa-uv-coral",
+"nome": "Blusa Manga Longa UV coral",
+"marca": "Coral",
+"hex": "#fb6a5b",
+"mod": "blusa-manga-longa-uv",
+"cat": "Fitness",
+"preco": 99.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 1,
+"G": 6,
+"GG": 1
+},
+"estoque": 11,
+"peso": 0.2,
+"desc": "Leve e respirável, para treinar, caminhar ou ir à praia.",
+"det": [
+"Poliamida",
+"UV50+"
+],
+"img": "img/p80.webp",
+"imgs": [
+"img/p80.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 96
+},
+{
+"id": "jaqueta-poliamida-marrom",
+"nome": "Jaqueta Poliamida marrom",
+"marca": "Marrom",
+"hex": "#5b3324",
+"mod": "jaqueta-poliamida",
+"cat": "Fitness",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 0,
+"M": 0,
+"G": 6,
+"GG": 2
+},
+"estoque": 8,
+"peso": 0.35,
+"desc": "Não amarrota e mantém a temperatura do corpo. Punho com passante para o polegar.",
+"det": [
+"Térmica",
+"Costuras embutidas"
+],
+"img": "img/p125.webp",
+"imgs": [
+"img/p125.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 97
+},
+{
+"id": "jaqueta-poliamida-verde",
+"nome": "Jaqueta Poliamida verde",
+"marca": "Verde",
+"hex": "#1f4a41",
+"mod": "jaqueta-poliamida",
+"cat": "Fitness",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 2,
+"G": 1,
+"GG": 3
+},
+"estoque": 9,
+"peso": 0.35,
+"desc": "Não amarrota e mantém a temperatura do corpo. Punho com passante para o polegar.",
+"det": [
+"Térmica",
+"Costuras embutidas"
+],
+"img": "img/p129.webp",
+"imgs": [
+"img/p129.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 98
+},
+{
+"id": "jaqueta-poliamida-cinza",
+"nome": "Jaqueta Poliamida cinza",
+"marca": "Cinza",
+"hex": "#5d666f",
+"mod": "jaqueta-poliamida",
+"cat": "Fitness",
+"preco": 149.9,
+"est": true,
+"grade": {
+"P": 2,
+"M": 2,
+"G": 3,
+"GG": 1
+},
+"estoque": 8,
+"peso": 0.35,
+"desc": "Não amarrota e mantém a temperatura do corpo. Punho com passante para o polegar.",
+"det": [
+"Térmica",
+"Costuras embutidas"
+],
+"img": "img/p133.webp",
+"imgs": [
+"img/p133.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 99
+},
+{
+"id": "jaqueta-casinha-de-abelha",
+"nome": "Jaqueta Casinha de Abelha",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "jaqueta-casinha-de-abelha",
+"cat": "Fitness",
+"preco": 169.9,
+"est": true,
+"grade": {
+"P": 0,
+"M": 2,
+"G": 6,
+"GG": 1
+},
+"estoque": 9,
+"peso": 0.4,
+"desc": "A mais pedida. Toque macio e proteção em atividades ao ar livre.",
+"det": [
+"Poliamida",
+"Proteção UV"
+],
+"img": "img/p34.webp",
+"imgs": [
+"img/p34.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 100
+},
+{
+"id": "jaqueta-corta-vento",
+"nome": "Jaqueta Corta-Vento",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "jaqueta-corta-vento",
+"cat": "Fitness",
+"preco": 159.9,
+"est": true,
+"grade": {
+"P": 1,
+"M": 4,
+"G": 5,
+"GG": 6
+},
+"estoque": 16,
+"peso": 0.35,
+"desc": "Leve, para o aquecimento e o pós-treino.",
+"det": [
+"Tecido leve",
+"Punho com elástico"
+],
+"img": "img/p126.webp",
+"imgs": [
+"img/p126.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 101
+},
+{
+"id": "bermuda-bolso-lateral",
+"nome": "Bermuda Bolso Lateral",
+"marca": "Cinza",
+"hex": "#5d666f",
+"mod": "bermuda-bolso-lateral",
+"cat": "Fitness",
+"preco": 89.9,
+"est": true,
+"grade": {
+"P": 5,
+"M": 4,
+"G": 5,
+"GG": 3,
+"XGG": 4,
+"X1": 0,
+"X2": 0
+},
+"estoque": 21,
+"peso": 0.25,
+"desc": "Bolso para celular e chaves, em lycra respirável.",
+"det": [
+"Bolso lateral",
+"Proteção solar"
+],
+"img": "img/p182.webp",
+"imgs": [
+"img/p182.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 102
+},
+{
+"id": "sunga-boxer-marinho",
+"nome": "Sunga Boxer marinho",
+"marca": "Marinho",
+"hex": "#1c2450",
+"mod": "sunga-boxer",
+"cat": "Masculino",
+"preco": 89.9,
+"est": true,
+"grade": {
+"38": 3,
+"40": 2,
+"42": 5,
+"44": 6,
+"46": 4,
+"48": 4,
+"50": 5,
+"52": 3
+},
+"estoque": 32,
+"peso": 0.15,
+"desc": "Conforto e proteção para o sol e a piscina.",
+"det": [
+"Forrada",
+"Proteção UV",
+"Bolso interno"
+],
+"img": "img/p7.webp",
+"imgs": [
+"img/p7.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 103
+},
+{
+"id": "sunga-boxer-azul",
+"nome": "Sunga Boxer azul",
+"marca": "Azul",
+"hex": "#6f93dc",
+"mod": "sunga-boxer",
+"cat": "Masculino",
+"preco": 89.9,
+"est": true,
+"grade": {
+"38": 2,
+"40": 1,
+"42": 0,
+"44": 4,
+"46": 1,
+"48": 5,
+"50": 3,
+"52": 4
+},
+"estoque": 20,
+"peso": 0.15,
+"desc": "Conforto e proteção para o sol e a piscina.",
+"det": [
+"Forrada",
+"Proteção UV",
+"Bolso interno"
+],
+"img": "img/p96.webp",
+"imgs": [
+"img/p96.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 104
+},
+{
+"id": "camisa-uv-raglan",
+"nome": "Camisa UV Raglan",
+"marca": "Preto",
+"hex": "#17171b",
+"mod": "camisa-uv-raglan",
+"cat": "Masculino",
+"preco": 99.9,
+"est": true,
+"grade": {
+"P": 3,
+"M": 3,
+"G": 1,
+"GG": 2,
+"XGG": 5,
+"X1": 2,
+"X2": 4
+},
+"estoque": 20,
+"peso": 0.2,
+"desc": "Toque gelado e manga raglan para nadar, pedalar ou caminhar.",
+"det": [
+"Poliamida",
+"UV50+"
+],
+"img": "img/p208.webp",
+"imgs": [
+"img/p208.webp"
+],
+"tags": [],
+"visivel": true,
+"ordem": 105
+}
+],
+"catalogos": [
+{
+"id": "reveillon",
+"nome": "Réveillon",
+"desc": "Branco, off white e pérolas.",
+"itens": [
+"maio-aro-v-off",
+"biquini-serena-off",
+"biquini-perola",
+"biquini-floral-perolas",
+"biquini-flores-3d",
+"biquini-conchinhas",
+"conjunto-croche-e-telinha",
+"top-conchas-com-perolas",
+"top-off-white-perolas",
+"conjunto-flores-e-calca",
+"calca-telinha",
+"saida-bata-branco"
+],
+"ordem": 0
+},
+{
+"id": "serenity",
+"nome": "Azul Serenity",
+"desc": "Azul claro, conchas e flores.",
+"itens": [
+"maio-cleia-azul",
+"maio-multiamarracao-azul",
+"maio-serenity-conchas",
+"maio-serenity-flores",
+"biquini-serenity",
+"pareo-estrela-do-mar-azul"
+],
+"ordem": 1
+},
+{
+"id": "artesanal",
+"nome": "Artesanal",
+"desc": "Bordados e crochês feitos à mão.",
+"itens": [
+"maio-serenity-conchas",
+"biquini-serenity",
+"biquini-bordado-a-mao",
+"biquini-conchas-do-mar",
+"biquini-conchinhas",
+"biquini-olivia",
+"vestido-de-croche",
+"conjunto-croche-e-telinha",
+"biquini-de-croche-nude",
+"top-conchas-com-perolas",
+"top-off-white-perolas",
+"conjunto-flores-e-calca",
+"biquini-croche-bordado",
+"saia-de-croche"
+],
+"ordem": 2
+},
+{
+"id": "tamanhos-maiores",
+"nome": "Tamanhos maiores",
+"desc": "Peças até o X2 ou o 52.",
+"itens": [
+"maio-cleia-azul",
+"maio-cleia-vermelho",
+"maio-cleia-verde",
+"maio-cleia-preto",
+"maio-cleia-marrom",
+"maio-square-verde",
+"maio-square-preto",
+"maio-square-vermelho",
+"maio-aro-v-vermelho",
+"maio-aro-v-marrom",
+"maio-aro-v-off",
+"maio-comfort",
+"maio-natacao-ziper",
+"maio-hidro-cirre",
+"biquini-cortininha-preto",
+"biquini-cortininha-vermelho",
+"biquini-cortininha-turquesa",
+"biquini-cortininha-pink",
+"biquini-cortinao-vermelho",
+"biquini-cortinao-marrom",
+"top-cortininha",
+"top-cortinao",
+"calcinha-borboleta",
+"calcinha-fio",
+"calcinha-argola",
+"short-praia",
+"conjunto-saia-short-pink",
+"conjunto-saia-short-branco",
+"conjunto-saia-short-magenta",
+"conjunto-top-e-calca",
+"conjunto-um-ombro",
+"conjunto-bermuda",
+"bermuda-bolso-lateral",
+"sunga-boxer-marinho",
+"sunga-boxer-azul",
+"camisa-uv-raglan"
+],
+"ordem": 3
+}
+]
+}

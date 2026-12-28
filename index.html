@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Porto das Sereias</title>
+    <meta
+      name="description"
+      content="Protótipo de loja virtual de moda praia e fitness. A pessoa navega por biquínis, maiôs, saídas, crochê e roupa de treino, monta o próprio biquíni, calcula o frete pelo CEP e finaliza a compra com pagamento simulado. Tem painel da equipe com login, vendas de exemplo, estoque por tamanho, pedidos e regras de frete. Visual branco, com fotos grandes e roxo só nos detalhes."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=League+Spartan:wght@500;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="painel.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="logo" viewBox="0 0 100 114">
+        <path
+          d="M50 111L6.3 36.4A7.7 7.7 0 0 1 11.9 25.4A7.7 7.7 0 0 1 20.4 16.3A7.8 7.8 0 0 1 31.3 9.8A7.9 7.9 0 0 1 43.6 6.4A7.9 7.9 0 0 1 56.4 6.4A7.9 7.9 0 0 1 68.7 9.8A7.8 7.8 0 0 1 79.6 16.3A7.7 7.7 0 0 1 88.1 25.4A7.7 7.7 0 0 1 93.7 36.4Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="5"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M50 98L11.9 25.4M50 98L20.4 16.3M50 98L31.3 9.8M50 98L43.6 6.4M50 98L56.4 6.4M50 98L68.7 9.8M50 98L79.6 16.3M50 98L88.1 25.4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="4"
+        />
+        <path d="M50 112L30 80Q50 70 70 80Z" fill="currentColor" />
+      </symbol>
+      <symbol id="i-busca" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m15.5 15.5 5 5" />
+      </symbol>
+      <symbol id="i-cor" viewBox="0 0 24 24">
+        <path d="M12 20S3.5 14.8 3.5 9A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8.5 2c0 5.8-8.5 11-8.5 11Z" />
+      </symbol>
+      <symbol id="i-sac" viewBox="0 0 24 24">
+        <path d="M5 8h14l1 12.5H4L5 8ZM8.5 10V7a3.5 3.5 0 0 1 7 0v3" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 7h17M3.5 12h17M3.5 17h17" /></symbol>
+      <symbol id="i-cam" viewBox="0 0 24 24">
+        <path d="M2.5 6.5h11v10h-11zM13.5 10h4l4 3.5v3h-8z" />
+        <circle cx="7" cy="17.5" r="1.8" />
+        <circle cx="17.5" cy="17.5" r="1.8" />
+      </symbol>
+    </svg>
+    <div id="site">
+      <p class="selo">Protótipo não oficial. Preços, estoque e fretes são estimados.</p>
+      <header class="top">
+        <div class="lin">
+          <button class="ic soM" id="abreMenu" aria-label="Abrir menu">
+            <svg><use href="#i-menu" /></svg>
+          </button>
+          <a class="marca" href="#inicio" aria-label="Porto das Sereias, início"
+            ><span><small>Porto das</small><b>sereias</b></span
+            ><svg><use href="#logo" /></svg
+          ></a>
+          <nav class="menu" id="menu" aria-label="Categorias"></nav>
+          <div class="acts">
+            <form id="fBusca" role="search">
+              <input type="search" id="busca" placeholder="Buscar" aria-label="Buscar produtos" /><button
+                class="ic"
+                aria-label="Buscar"
+              >
+                <svg><use href="#i-busca" /></svg>
+              </button>
+            </form>
+            <a class="ic" href="#favoritos" aria-label="Favoritos"
+              ><svg><use href="#i-cor" /></svg
+            ></a>
+            <button class="ic" id="abreSac" aria-label="Abrir sacola">
+              <svg><use href="#i-sac" /></svg><b id="qtd" hidden>0</b>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <div data-v="inicio">
+          <section class="hero">
+            <a href="#item-calca-telinha"
+              ><picture class="mold"
+                ><source media="(max-width:760px)" srcset="img/g-capa-alta.webp" />
+                <img
+                  src="img/g-capa.webp"
+                  alt="Modelo com biquíni marrom de estrelas bordadas e calça telinha branca" /></picture
+            ></a>
+            <div class="fala">
+              <h1>Moda praia feita em Divinópolis</h1>
+              <div>
+                <p>Biquínis, maiôs e crochês de fabricação própria, do 38 ao 52.</p>
+                <div class="acoes">
+                  <a class="btn" href="#produtos">Ver a loja</a
+                  ><a class="txt" href="#monte">Montar um biquíni</a>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section aria-label="Categorias"><div class="tipos" id="tipos"></div></section>
+          <section class="vit">
+            <div class="tit">
+              <h2>Em destaque</h2>
+              <a class="txt" href="#produtos">Ver tudo</a>
+            </div>
+            <div class="mosaico">
+              <a class="peca1" href="#item-biquini-floral-perolas"
+                ><i class="mold px"
+                  ><img
+                    src="img/g-renda.webp"
+                    alt="Modelo com biquíni de renda bordada com pérolas"
+                    loading="lazy" /></i
+                ><span>Biquíni Floral Pérolas<b id="pFloral"></b></span
+              ></a>
+              <div class="grade" id="destaques"></div>
+            </div>
+          </section>
+          <section class="tex" aria-label="Texturas das peças">
+            <a href="#item-maio-serenity-conchas"
+              ><span class="mold"
+                ><img src="img/x-buzios.webp" alt="Textura: búzios e pérolas" loading="lazy" /></span
+              ><b>Búzios e pérolas</b><small>Maiô Serenity Conchas</small></a
+            ><a href="#item-biquini-floral-perolas"
+              ><span class="mold"
+                ><img src="img/x-renda.webp" alt="Textura: renda bordada" loading="lazy" /></span
+              ><b>Renda bordada</b><small>Biquíni Floral Pérolas</small></a
+            ><a href="#cat-fitness"
+              ><span class="mold"
+                ><img src="img/x-canelado.webp" alt="Textura: canelado" loading="lazy" /></span
+              ><b>Canelado</b><small>Linha fitness</small></a
+            ><a href="#item-biquini-serenity"
+              ><span class="mold"><img src="img/x-conchas.webp" alt="Textura: conchas" loading="lazy" /></span
+              ><b>Conchas</b><small>Biquíni Serenity</small></a
+            >
+          </section>
+          <section class="monte" id="monte" aria-labelledby="tMonte">
+            <div class="palco">
+              <canvas id="tela0" aria-hidden="true"></canvas
+              ><canvas id="tela" role="img" aria-label="Modelo com o biquíni nas cores escolhidas"></canvas>
+            </div>
+            <div class="ctrl">
+              <h2 id="tMonte">Monte seu biquíni</h2>
+              <div id="opMonte"></div>
+            </div>
+          </section>
+          <section class="macro">
+            <a href="#item-top-conchas-com-perolas"
+              ><span class="mold px"
+                ><img
+                  src="img/g-croche.webp"
+                  alt="Detalhe do crochê branco com fileiras de pérolas"
+                  loading="lazy" /></span
+            ></a>
+            <div class="fala">
+              <h2>Crochê e bordado à mão</h2>
+              <div>
+                <p>Pérolas, búzios e conchas aplicados à mão no ateliê. Muitas são peças únicas.</p>
+                <a class="txt" href="#colecao-artesanal">Ver peças artesanais</a>
+              </div>
+            </div>
+          </section>
+          <section class="colec" id="colecoes">
+            <span class="mold px"
+              ><img src="img/g-praia.webp" alt="Modelo na areia com maiô azul de flores" loading="lazy"
+            /></span>
+            <div>
+              <h2>Coleções</h2>
+              <div id="listaCols"></div>
+            </div>
+          </section>
+          <section class="mar">
+            <div class="onda">
+              <img
+                src="img/areia.webp"
+                alt="Espuma do mar chegando na areia, com uma estrela-do-mar dourada"
+              /><canvas id="mar" aria-hidden="true"></canvas>
+            </div>
+            <div class="fala">
+              <h2>Saídas de praia</h2>
+              <div>
+                <p>Pareôs, vestidos e calças leves para usar por cima.</p>
+                <a class="txt" href="#cat-saidas">Ver saídas</a>
+              </div>
+            </div>
+          </section>
+          <section class="serv">
+            <div id="frete">
+              <h2>Calcule seu frete</h2>
+              <p>Enviamos para todo o Brasil. Em Divinópolis, receba por motoboy ou retire na loja.</p>
+              <div data-frete="casa"></div>
+            </div>
+            <div id="loja">
+              <h2>Visite a loja</h2>
+              <dl>
+                <dt>Endereço</dt>
+                <dd>
+                  Divishop, loja 89A, 2º piso<br />Av. JK, 1200, Santa Clara<br />Divinópolis, MG, 35500-887
+                </dd>
+                <dt>Horário</dt>
+                <dd>Segunda a sexta, 8h às 18h<br />Sábado, 9h às 14h</dd>
+                <dt>WhatsApp</dt>
+                <dd>(37) 99954-7906</dd>
+              </dl>
+              <div class="acoes">
+                <a
+                  class="btn"
+                  href="https://www.google.com/maps/search/?api=1&query=Porto+das+Sereias+Divishop+Divinopolis"
+                  >Como chegar</a
+                ><a
+                  class="txt"
+                  href="https://wa.me/5537999547906?text=Ol%C3%A1!%20Quero%20comprar%20no%20atacado."
+                  >Comprar no atacado</a
+                >
+              </div>
+            </div>
+            <img src="img/g-linhas.webp" alt="Prateleiras com linhas coloridas no ateliê" loading="lazy" />
+          </section>
+        </div>
+        <div data-v="produtos" hidden>
+          <section class="faixa lista">
+            <div class="tit">
+              <div>
+                <h1 id="titProd">Catálogo</h1>
+                <p id="subProd" aria-live="polite"></p>
+              </div>
+              <label class="ord"
+                ><span>Ordenar</span
+                ><select id="ordem">
+                  <option value="novo">Destaques</option>
+                  <option value="menor">Menor preço</option>
+                  <option value="maior">Maior preço</option>
+                  <option value="nome">Nome</option>
+                </select></label
+              >
+            </div>
+            <div class="scroll chips" id="fCats"></div>
+            <details class="filtros" id="filtros">
+              <summary>Filtrar por tamanho, cor e preço <b id="nFil"></b></summary>
+              <div class="fgr">
+                <fieldset>
+                  <legend>Tamanho</legend>
+                  <div id="fTams" class="pil"></div>
+                </fieldset>
+                <fieldset>
+                  <legend>Cor</legend>
+                  <div id="fCores" class="pil"></div>
+                </fieldset>
+                <fieldset>
+                  <legend>Preço</legend>
+                  <select id="faixa" aria-label="Faixa de preço">
+                    <option value="">Qualquer preço</option>
+                    <option value="0-100">Até R$ 100</option>
+                    <option value="100-150">R$ 100 a R$ 150</option>
+                    <option value="150-200">R$ 150 a R$ 200</option>
+                    <option value="200-1e9">Acima de R$ 200</option></select
+                  ><button class="lnk" id="limpa" type="button">Limpar filtros</button>
+                </fieldset>
+              </div>
+            </details>
+            <div class="grade" id="grade"></div>
+            <p id="vazio" hidden>Nenhuma peça com esses filtros. Mude o tamanho ou a cor.</p>
+            <button class="btn linha mais" id="mais">Mostrar mais peças</button>
+          </section>
+        </div>
+        <div data-v="item" id="vItem" hidden></div>
+        <div data-v="compra" id="vCompra" hidden></div>
+        <div data-v="conta" id="vConta" hidden></div>
+        <div data-v="privacidade" hidden>
+          <section class="faixa lista texto">
+            <h1>Política de privacidade</h1>
+            <p class="nota">Atualizada em 28 de dezembro de 2026.</p>
+            <p>
+              Este site é um protótipo não oficial. Nenhuma venda é real e nenhum valor é cobrado. Use dados
+              fictícios ao testar.
+            </p>
+            <h2>Dados que você informa</h2>
+            <ul>
+              <li>Na compra: nome, WhatsApp, e-mail e forma de pagamento escolhida.</li>
+              <li>Na entrega: CEP, rua, número, complemento, bairro, cidade e estado.</li>
+              <li>Na navegação: peças da sacola, favoritos e último CEP consultado.</li>
+            </ul>
+            <p>O site não pede CPF nem dados de cartão.</p>
+            <h2>Para que servem</h2>
+            <p>
+              Os dados servem para calcular o frete, montar o pedido e mostrar o andamento dele. Não são
+              usados para publicidade nem vendidos.
+            </p>
+            <h2>Onde ficam</h2>
+            <p>
+              Os dados ficam gravados só neste navegador, no armazenamento local. Este protótipo não tem
+              servidor nem banco de dados. Quem usar este mesmo navegador e entrar na área da equipe consegue
+              ver os pedidos feitos nele.
+            </p>
+            <h2>Serviços de terceiros</h2>
+            <ul>
+              <li>ViaCEP: recebe o CEP digitado na compra para completar o endereço.</li>
+              <li>Google Fonts: entrega as fontes do site e recebe o endereço IP do seu aparelho.</li>
+              <li>
+                WhatsApp, Instagram e Google Maps: abrem só quando você toca no link e seguem as políticas
+                próprias.
+              </li>
+            </ul>
+            <p>O site não usa cookies próprios nem ferramentas de análise de visitas.</p>
+            <h2>Por quanto tempo</h2>
+            <p>
+              Os dados ficam até você apagá-los. Para apagar tudo, limpe os dados deste site nas configurações
+              do navegador.
+            </p>
+            <h2>Seus direitos</h2>
+            <p>
+              A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante acesso, correção, exclusão e
+              informação sobre o uso dos seus dados. Como tudo fica no seu navegador, você mesmo controla e
+              apaga esses dados.
+            </p>
+            <h2>Antes de vender de verdade</h2>
+            <p>
+              Esta política precisa ser revista antes da abertura da loja, com razão social, CNPJ, contato do
+              responsável pelos dados, serviço de pagamento, transportadora e prazos de guarda.
+            </p>
+          </section>
+        </div>
+      </main>
+      <footer>
+        <div>
+          <p class="marca">
+            <span><small>Porto das</small><b>sereias</b></span
+            ><svg><use href="#logo" /></svg>
+          </p>
+          <p>Moda praia e fitness de fabricação própria.</p>
+        </div>
+        <div>
+          <h3>Comprar</h3>
+          <p>
+            <a href="#produtos">Catálogo</a><a href="#monte">Monte seu biquíni</a
+            ><a href="#colecao-tamanhos-maiores">Tamanhos maiores</a>
+          </p>
+        </div>
+        <div>
+          <h3>Ajuda</h3>
+          <p>
+            <a href="#pedidos">Meus pedidos</a><a href="#frete">Calcular frete</a
+            ><button class="lnk" data-medidas>Guia de tamanhos</button
+            ><a href="#privacidade">Política de privacidade</a>
+          </p>
+        </div>
+        <div>
+          <h3>Contato</h3>
+          <p>
+            <a href="https://wa.me/5537999547906">(37) 99954-7906</a
+            ><a href="https://www.instagram.com/portodassereias/">Instagram</a
+            ><a href="#painel">Área da equipe</a>
+          </p>
+        </div>
+        <p class="fim">
+          Protótipo não oficial. Produtos e fotos do Instagram @portodassereias. Endereço e horário do Google.
+        </p>
+      </footer>
+    </div>
+    <div id="painel" hidden></div>
+    <dialog id="dlg" aria-label="Janela"></dialog>
+    <div id="aviso" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+    <script src="painel.js"></script>
+  </body>
+</html>
