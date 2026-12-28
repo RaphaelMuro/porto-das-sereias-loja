@@ -1,0 +1,101 @@
+@layer site, theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source('.');
+
+@theme {
+  --font-sans: Figtree, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, Menlo, Consolas, monospace;
+}
+
+@layer base {
+  .cb {
+    line-height: 1.45;
+    -webkit-text-size-adjust: 100%;
+    & *,
+    & ::before,
+    & ::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border: 0 solid;
+      min-width: auto;
+    }
+    & :is(h1, h2, h3) {
+      font-size: inherit;
+      font-weight: inherit;
+      line-height: inherit;
+      letter-spacing: inherit;
+      text-wrap: inherit;
+    }
+    & a {
+      color: inherit;
+      text-decoration: inherit;
+    }
+    & :is(b, strong) {
+      font-weight: bolder;
+    }
+    & small {
+      font-size: 80%;
+    }
+    & table {
+      border-collapse: collapse;
+      text-indent: 0;
+      width: auto;
+    }
+    & :is(th, td) {
+      text-align: left;
+      font-weight: inherit;
+      font-size: inherit;
+      color: inherit;
+      vertical-align: middle;
+    }
+    & dl {
+      display: block;
+      grid-template-columns: none;
+    }
+    & dt {
+      color: inherit;
+    }
+    & :is(ol, ul) {
+      list-style: none;
+    }
+    & :is(img, svg, canvas) {
+      display: block;
+      vertical-align: middle;
+    }
+    & img {
+      max-width: 100%;
+      height: auto;
+    }
+    & :is(button, input, select, textarea) {
+      font: inherit;
+      letter-spacing: inherit;
+      color: inherit;
+      border-radius: 0;
+      background: transparent;
+      min-height: 0;
+    }
+    & input[type='checkbox'] {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      accent-color: var(--cb-primary);
+    }
+    & textarea {
+      resize: vertical;
+    }
+    & ::file-selector-button {
+      font: inherit;
+      font-weight: 600;
+      margin-right: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      color: inherit;
+      background: var(--cb-well);
+    }
+    & select option {
+      color: #17181c;
+      background: #fff;
+    }
+  }
+}

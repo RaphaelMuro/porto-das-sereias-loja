@@ -1,0 +1,2 @@
+Painel adaptado de "Corbel, Sales Analytics Dashboard", de Code and Chill.
+Original: https://21st.dev/@codeandchill/components/corbel-sales-dashboard
